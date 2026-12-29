@@ -1,0 +1,97 @@
+﻿body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+}
+
+.container {
+    width: 700px;
+    margin: 60px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.2);
+    box-sizing: border-box;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+}
+
+td {
+    padding: 10px;
+}
+
+input[type=text],
+input[type=password] {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+    input[type=text]:focus,
+    input[type=password]:focus {
+        border-color: #4CAF50;
+        outline: none;
+    }
+
+input[type=submit],
+input[type=button],
+button {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+    input[type=submit]:hover,
+    input[type=button]:hover,
+    button:hover {
+        background: #388E3C;
+    }
+
+asp\:Button {
+    margin-top: 10px;
+}
+
+#LblMessage {
+    color: red;
+    font-weight: bold;
+}
+
+.GridView {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px auto;
+}
+
+    .GridView th {
+        background: #4CAF50;
+        color: white;
+        padding: 12px;
+    }
+
+    .GridView td {
+        padding: 10px;
+        border: 1px solid #ddd;
+    }
+
+    .GridView tr:nth-child(even) {
+        background: #f2f2f2;
+    }
+
+    .GridView tr:hover {
+        background: #ddd;
+    }
